@@ -81,6 +81,16 @@ internal static class SelfTests
         Require(!numeric2024.IsAppleMagicTrackpad);
         Require(RawInputWindow.ShouldDispatchRawReport(numeric2024));
 
+        var numeric2024BluetoothName = @"HID\{00001124-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&0322&COL01\9&20F4DE91&0&0000";
+        var numeric2024BluetoothParsed = DeviceCatalog.ParseVidPid(numeric2024BluetoothName);
+        var numeric2024Bluetooth = new HidDeviceInfo(IntPtr.Zero, numeric2024BluetoothName, numeric2024BluetoothParsed.VendorId, numeric2024BluetoothParsed.ProductId, null, null, null);
+        Require(numeric2024BluetoothParsed.VendorId == DeviceCatalog.AppleBluetoothVendorId);
+        Require(numeric2024BluetoothParsed.ProductId == DeviceCatalog.MagicKeyboardNumeric2024);
+        Require(numeric2024Bluetooth.ProductName == "Magic Keyboard with Touch ID and Numeric Keypad (2024)");
+        Require(numeric2024Bluetooth.IsAppleKeyboard);
+        Require(!numeric2024Bluetooth.IsAppleMagicTrackpad);
+        Require(RawInputWindow.ShouldDispatchRawReport(numeric2024Bluetooth));
+
         var trackpadName = @"HID\VID_05AC&PID_0324&COL02\9&102B385&0&0000";
         var trackpad = new HidDeviceInfo(IntPtr.Zero, trackpadName, DeviceCatalog.AppleUsbVendorId, DeviceCatalog.MagicTrackpad2UsbC, null, 0x0D, 0x05);
         Require(trackpad.IsAppleMagicTrackpad);

@@ -54,15 +54,15 @@ function Convert-ToStringArray {
 function Test-MagicKeyboardText {
     param([string]$Text)
 
-    return $Text -match 'VID&0001004C_PID&(0320|0267|026C)' -or
-        $Text -match 'VID_05AC&PID_(0321|0267|026C)'
+    return $Text -match 'VID&0001004C_PID&(0320|0322|0267|026C)' -or
+        $Text -match 'VID_05AC&PID_(0321|0322|0267|026C)'
 }
 
 function Test-FilterTargetInstanceId {
     param([string]$InstanceId)
 
-    return $InstanceId -match '^BTHENUM\\\{00001124-0000-1000-8000-00805F9B34FB\}_VID&0001004C_PID&(0320|0267|026C)' -or
-        $InstanceId -match '^USB\\VID_05AC&PID_(0321|0267|026C)&MI_01'
+    return $InstanceId -match '^BTHENUM\\\{00001124-0000-1000-8000-00805F9B34FB\}_VID&0001004C_PID&(0320|0322|0267|026C)' -or
+        $InstanceId -match '^USB\\VID_05AC&PID_(0321|0322|0267|026C)&MI_01'
 }
 
 function Get-MagicKeyboardDevices {

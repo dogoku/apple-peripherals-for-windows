@@ -252,7 +252,7 @@ public static partial class DeviceBattery
             var script = """
 $ErrorActionPreference = 'SilentlyContinue'
 $devices = Get-PnpDevice -PresentOnly | Where-Object {
-    $_.InstanceId -match 'VID_05AC|VID&0001004C|VID_004C|PID_0324|PID_0321|PID_0320|PID_0265|PID_030E' -or
+    $_.InstanceId -match 'VID_05AC|VID&0001004C|VID_004C|PID_0324|PID_0322|PID_0321|PID_0320|PID_0265|PID_030E' -or
     $_.FriendlyName -match 'Magic (Trackpad|Keyboard)|Apple Wireless Keyboard'
 }
 $devices | ForEach-Object {
