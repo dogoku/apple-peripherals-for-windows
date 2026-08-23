@@ -30,6 +30,7 @@ AppleKeyboardFilter.sys=1
 [AppleKeyboardFilter.NTamd64]
 %MagicKeyboard.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&0320
 %MagicKeyboard.UsbC.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0321&MI_01
+%MagicKeyboard.Numeric2024.Usb.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0322&MI_01
 %MagicKeyboard.Legacy.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&0267
 %MagicKeyboard.Legacy.Usb.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0267&MI_01
 %MagicKeyboard.Numeric.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&026C
@@ -38,6 +39,7 @@ AppleKeyboardFilter.sys=1
 [AppleKeyboardFilter.NTarm64]
 %MagicKeyboard.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&0320
 %MagicKeyboard.UsbC.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0321&MI_01
+%MagicKeyboard.Numeric2024.Usb.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0322&MI_01
 %MagicKeyboard.Legacy.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&0267
 %MagicKeyboard.Legacy.Usb.DevDesc%=UsbKeyboard_Install,USB\VID_05AC&PID_0267&MI_01
 %MagicKeyboard.Numeric.Bluetooth.DevDesc%=BthKeyboard_Install,BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&026C
@@ -96,6 +98,7 @@ DiskName="Apple Keyboard Filter Install Disk"
 ServiceDescription="Apple Keyboard Filter"
 MagicKeyboard.Bluetooth.DevDesc="Apple Magic Keyboard Bluetooth Globe/Fn Filter"
 MagicKeyboard.UsbC.DevDesc="Apple Magic Keyboard USB-C Globe/Fn Filter"
+MagicKeyboard.Numeric2024.Usb.DevDesc="Apple Magic Keyboard with Touch ID and Numeric Keypad (2024) USB Globe/Fn Filter"
 MagicKeyboard.Legacy.Bluetooth.DevDesc="Apple Magic Keyboard Bluetooth Globe/Fn Filter"
 MagicKeyboard.Legacy.Usb.DevDesc="Apple Magic Keyboard USB Globe/Fn Filter"
 MagicKeyboard.Numeric.Bluetooth.DevDesc="Apple Magic Keyboard Numeric Bluetooth Globe/Fn Filter"

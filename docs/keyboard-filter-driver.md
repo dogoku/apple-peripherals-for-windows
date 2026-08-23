@@ -10,8 +10,11 @@ The INF targets these Apple keyboard IDs:
 
 - Bluetooth Magic Keyboard USB-C: `BTHENUM\{00001124-0000-1000-8000-00805f9b34fb}_VID&0001004c_PID&0320`
 - USB-C Magic Keyboard: `USB\VID_05AC&PID_0321&MI_01`
+- Magic Keyboard with Touch ID and Numeric Keypad (2024), USB keyboard interface only: `USB\VID_05AC&PID_0322&MI_01`
 - Legacy Magic Keyboard A1644: Bluetooth PID `0267`, USB PID `0267`
 - Magic Keyboard with Numeric Keypad: Bluetooth PID `026C`, USB PID `026C`
+
+The PID `0322` entry enables the keyboard and Globe/Fn filter interface only. It does not provide Touch ID or Bluetooth support.
 
 ## Build
 

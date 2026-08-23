@@ -71,6 +71,16 @@ internal static class SelfTests
         Require(!device.IsAppleMagicTrackpad);
         Require(RawInputWindow.ShouldDispatchRawReport(device));
 
+        var numeric2024Name = @"HID\VID_05AC&PID_0322&MI_01&COL01\7&20F4DE91&0&0000";
+        var numeric2024Parsed = DeviceCatalog.ParseVidPid(numeric2024Name);
+        var numeric2024 = new HidDeviceInfo(IntPtr.Zero, numeric2024Name, numeric2024Parsed.VendorId, numeric2024Parsed.ProductId, null, null, null);
+        Require(numeric2024Parsed.VendorId == DeviceCatalog.AppleUsbVendorId);
+        Require(numeric2024Parsed.ProductId == DeviceCatalog.MagicKeyboardNumeric2024);
+        Require(numeric2024.ProductName == "Magic Keyboard with Touch ID and Numeric Keypad (2024)");
+        Require(numeric2024.IsAppleKeyboard);
+        Require(!numeric2024.IsAppleMagicTrackpad);
+        Require(RawInputWindow.ShouldDispatchRawReport(numeric2024));
+
         var trackpadName = @"HID\VID_05AC&PID_0324&COL02\9&102B385&0&0000";
         var trackpad = new HidDeviceInfo(IntPtr.Zero, trackpadName, DeviceCatalog.AppleUsbVendorId, DeviceCatalog.MagicTrackpad2UsbC, null, 0x0D, 0x05);
         Require(trackpad.IsAppleMagicTrackpad);

@@ -40,7 +40,7 @@ public static class KeyboardFilterDriverStatus
     private const string FilterServiceName = "AppleKeyboardFilter";
     private const string BluetoothHidServiceId = "{00001124-0000-1000-8000-00805f9b34fb}";
     private static readonly string[] BluetoothPids = ["0320", "0267", "026C"];
-    private static readonly string[] UsbPids = ["0321", "0267", "026C"];
+    private static readonly string[] UsbPids = ["0321", "0322", "0267", "026C"];
 
     public static KeyboardFilterDriverState Query(bool includeDriverStorePackages = false)
     {
